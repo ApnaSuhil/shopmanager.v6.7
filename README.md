@@ -1,0 +1,1 @@
+# shopmanager.v6.7
