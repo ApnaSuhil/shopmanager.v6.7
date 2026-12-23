@@ -1,0 +1,29 @@
+{
+  "name": "ShopManager by Apnasuhil v6.7",
+  "short_name": "ShopManager",
+  "description": "Complete Business ERP v6.7 \u2014 All Phases (POS, GST Suite GSTR-1/3B/CDNR/ITC, Quotations, Multi-App Split, E-Way Bill, Debit Notes, Finance/EMI, P&L, Bank & Drawings, CSC Wallets, Attendance/Salary Paid, Part Undo, Vendor Payable, Client Portal Pro & RBAC)",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f1f5f9",
+  "theme_color": "#0c4ab2",
+  "icons": [
+    {
+      "src": "./logo-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./logo-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./logo-512-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
